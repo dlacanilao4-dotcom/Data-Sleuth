@@ -215,15 +215,6 @@
                 <!-- Items will be generated here -->
             </div>
         </div>
-        
-        <!-- Leaderboard and User Info -->
-        <div class="bg-slate-800 p-6 rounded-2xl shadow-2xl border border-blue-900/50 mt-6 max-w-xl mx-auto">
-            <h2 class="text-xl font-bold text-cyan-400 mb-4 border-b border-slate-700 pb-2">Top Sleuths (Real-Time Leaderboard)</h2>
-            <ol id="leaderboard" class="list-decimal pl-5 text-slate-300 min-h-[100px] space-y-1">
-                <li class="text-slate-500">Loading leaderboard...</li>
-            </ol>
-            <p id="user-id-display" class="mt-4 text-xs text-slate-500 break-all pt-2 border-t border-slate-700">User ID: Loading...</p>
-        </div>
 
 
         <!-- Modal for Game Start / Win / Loss / Instructions -->
@@ -253,8 +244,7 @@
                 </div>
 
                 <div id="modal-content">
-                    <input type="text" id="player-name-input" placeholder="Enter your Sleuth Name"
-                           class="bg-slate-800 border-2 border-blue-500 text-white p-3 rounded-lg mb-4 w-full text-center focus:outline-none focus:ring-2 focus:ring-cyan-400" maxlength="15" />
+                    <input type="text" id="player-name-input" hidden>
                 </div>
                 <button id="modal-action-button" class="sleuth-button bg-blue-600 hover:bg-blue-500 text-white py-3 px-8 rounded-xl transition duration-200 shadow-xl shadow-blue-800/50">
                     Start Level 1
