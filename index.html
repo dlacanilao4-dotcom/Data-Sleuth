@@ -226,21 +226,20 @@
                 <!-- Instructions Content -->
                 <div id="instructions-content" class="text-left text-sm bg-slate-800 p-5 rounded-xl mb-6 border border-slate-700">
                     <h3 class="text-lg font-bold text-yellow-400 mb-3">How to Play:</h3>
-                    <ol class="list-decimal list-inside space-y-2 text-slate-400">
-                        <li>The Grid: The 5x5 grid contains 25 unique items.</li>
-                        <li>The Goal: Find the single hidden 'Target Item'.</li>
-                        <li>The Clues: You have 3 clues. Each clue is only visible for 10 seconds!</li>
-                        <li>Starting the Game: The main countdown timer starts only when you click 'Reveal Clue 1'.</li>
-                        <li>Deduction: Eliminate (do not click) items that 'do not' match the revealed clues.</li>
-                        <li>Guessing: Click on the tile you believe is the Target Item.</li>
-                        <li>Penalties:
-                            <ul class="list-disc list-inside ml-4 mt-1">
-                                <li>Incorrect Guess: Lose 1 Life and incur a -5 second time penalty.</li>
-                                <li>An incorrect guess 'immediately' reveals the next unrevealed clue (for 10 seconds).</li>
-                            </ul>
-                        </li>
-                        <li>Winning: Find the Target Item before time runs out or you lose all 3 lives. Good luck, Sleuth!</li>
-                    </ol>
+                    <ul>
+    <li><strong>Objective:</strong> Find the single hidden 'Target Item' among the 25 unique items in the 5x5 grid.</li>
+    <li><strong>Start:</strong> The main game timer begins when you click 'Reveal Clue 1'.</li>
+    <li><strong>Clues:</strong> You have up to 3 clues (each is visible for only 10 seconds).</li>
+    <li><strong>Deduction:</strong> Use the clue to mentally eliminate items that do not match the criteria. (Do not click the eliminated items).</li>
+    <li><strong>Guessing:</strong> Click the tile you believe is the Target Item.</li>
+    <li><strong>Penalties (Incorrect Guess):</strong>
+        <ul>
+            <li>You lose 1 Life and incur a -5 second time penalty.</li>
+            <li>The next unrevealed clue is revealed immediately for 10 seconds.</li>
+        </ul>
+    </li>
+    <li><strong>Winning:</strong> Find the Target Item before the time runs out or you lose all 3 lives.</li>
+</ul>
                 </div>
 
                 <div id="modal-content">
@@ -262,7 +261,7 @@
         
         // --- 1. GAME CONSTANTS AND DATA DEFINITIONS ---
 
-        const MAX_LIVES = 3;
+        constMAX_LIVES = 3;
         const STARTING_SCORE = 0;
         const POINTS_PER_LEVEL = 100;
         const POINTS_PER_SECOND_BONUS = 2;
@@ -936,3 +935,4 @@
     </script>
 </body>
 </html>
+
