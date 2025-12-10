@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Data Sleuth: Single Clue Deduction</title>
+    <title>The Data Sleuth</title>
     <!-- Load Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght%40400;600;700;800&display=swap" rel="stylesheet">
@@ -692,7 +692,7 @@
 
             if (type === 'start') {
                 title.textContent = 'Welcome, Data Sleuth!';
-                message.textContent = `Get ready to deduce the target! Enter your name to begin.`;
+                message.textContent = `Get ready to deduce the target!`;
                 actionButton.textContent = 'Start Level 1';
                 actionButton.onclick = () => startGame(1);
                 modal.querySelector('.border-4').classList.add('border-blue-500');
@@ -935,4 +935,5 @@
     </script>
 </body>
 </html>
+
 
